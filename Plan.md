@@ -1,6 +1,6 @@
 # What is doing now
 * Using save-abandoned-projects/libgitops in ignite, but the latest libgitops is not compatible with ignite, it needs to change to interface used by ignite
-* Upgrading golang version in ignite
+* Upgrading golang and modules version in ignite
 
 # What is next?
 * Fix the ignite bugs and do some test
